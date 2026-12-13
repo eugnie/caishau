@@ -1,0 +1,88 @@
+/*Body*/
+body {
+  font-family: 'Comfortaa', sans-serif;
+}
+
+.main-header .logo {
+  font-family: 'Comfortaa', sans-serif;
+  font-size: 25px;
+}
+
+.sticky_footer {    
+  position: fixed;    
+  bottom: 0;    
+  right: 0;    
+  left: 0;
+  width: 230px;
+  height: 30px;
+  background: transparent;    
+  z-index: 1000;
+}
+
+.ext_footer {    
+  position: fixed;    
+  bottom: 0;    
+  right: 0;    
+  left: 0;
+  background: transparent;    
+  z-index: 1000;
+}
+
+/*Updating colours*/
+
+.skin-yellow .main-header .navbar {
+	background-color: #D19343;
+}
+
+.skin-yellow .main-header .logo {
+	background-color: #D19343;
+	color: #fff;
+	border-bottom: 0 solid transparent;
+}
+
+.skin-yellow .main-header .logo:hover {
+	background-color: #D19343;
+}
+
+.skin-yellow .sidebar-menu > li.active > a {
+	color: #fff;
+	background: #1e282c;
+	border-left-color: #D19343;
+}
+
+.btn-warning {
+  background-color:#D19343;
+  border-color:#D19343
+}
+
+.btn-warning.hover .btn-warning:active .btn-warning:hover {
+  background-color:#D19343
+}
+
+.alert-warning {
+  border-color:#D19343
+}
+
+.skin-yellow .main-header .navbar .sidebar-toggle:hover {
+  background-color:#D19343
+}
+
+@media (max-width:767px) {
+  .skin-yellow .main-header .navbar .dropdown-menu li a:hover {
+    background:#D19343
+  }
+}
+
+.nav-tabs-custom > .nav-tabs > li.active {
+	border-top-color: #d8dce3;
+}
+
+.box.box-solid.box-warning > .box-header {
+	color: #fff;
+	background: #2c3b41;
+	background-color: #2c3b41;
+}
+
+.box.box-solid.box-warning {
+	border: 1px solid #2c3b41;
+}
